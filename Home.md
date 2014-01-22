@@ -1,1 +1,0 @@
-Welcome to the Aspose_for_VSTO wiki!
