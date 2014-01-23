@@ -1,5 +1,4 @@
-**VSTO**
-
+### **VSTO**
 Following steps are required to accomplish this task:
 
 1. Create a new project in Visual Studio.
@@ -43,8 +42,7 @@ Following steps are required to accomplish this task:
             projectApplication.FileCloseAll(PjSaveType.pjDoNotSave);
 
 ```
-**Aspose.Tasks**
-
+###**Aspose.Tasks**
 The following steps are required to accomplish this task:
 
 1. Create a new project in Visual Studio.
@@ -71,6 +69,5 @@ The following steps are required to accomplish this task:
             }
 ```
 
-** Download **
-
+**Download**
 * [Sample Code]()
