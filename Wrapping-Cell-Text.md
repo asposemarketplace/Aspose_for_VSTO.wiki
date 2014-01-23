@@ -1,12 +1,12 @@
 To create a worksheet with two cells, one with wrapped text and one without:
 
-1. Set up the worksheet:
+**1.** Set up the worksheet:
 
      a. Create a workbook.
 
      b. Access the first worksheet.
 
-2. Add text:
+**2.** Add text:
 
      a. Add text to cell A1.
 
