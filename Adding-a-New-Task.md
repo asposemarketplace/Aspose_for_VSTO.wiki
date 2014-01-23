@@ -1,5 +1,4 @@
-**VSTO**
-
+###**VSTO**
 To add a task using VSTO:
 
 1. Create a new project in Visual Studio.
@@ -36,8 +35,7 @@ This imports the Microsoft.Office.Interop.MSProject namespace at the start of yo
             projectApplication.FileCloseAll(Microsoft.Office.Interop.MSProject.PjSaveType.pjSave);
 ```
 
-**Aspose.Tasks**
-
+###**Aspose.Tasks**
 To add tasks to project files using Aspose.Tasks for .NET:
 
 1. Create a new project in Visual Studio.
@@ -70,5 +68,4 @@ This imports the Aspose.Tasks namespace at the start of your code. Use the code 
 ```
 
 **Download**
-
 * [Sample Code]()
