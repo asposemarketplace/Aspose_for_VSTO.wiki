@@ -1,5 +1,4 @@
-**VSTO**
-
+###**VSTO**
 The following steps are required to accomplish this task:
 
 1. Create a new project in Visual Studio.
@@ -36,8 +35,7 @@ This imports the Microsoft.Office.Interop.MSProject namespace at the start of th
             projectApplication.FileCloseAll(Microsoft.Office.Interop.MSProject.PjSaveType.pjSave);
 ```
 
-**Aspose.Tasks**
-
+###**Aspose.Tasks**
 The following steps are required to accomplish this task:
 
 1. Create a new project in Visual Studio.
@@ -85,5 +83,4 @@ This imports the Aspose.Tasks namespace at the start of the code.
 ```
 
 **Download**
-
 * [Sample Code]()
