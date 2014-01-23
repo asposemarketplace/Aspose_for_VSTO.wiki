@@ -12,7 +12,7 @@ To create a worksheet with two cells, one with wrapped text and one without:
 
      b. Add wrapped text to cell A5.
 
-3. Save the spreadsheet.
+**3.** Save the spreadsheet.
 
 The code samples below show how to perform these steps using VSTO with either C#. Code samples that show how to do the same thing using Aspose.Cells for .NET, again using either C# follow immediately after.
 
