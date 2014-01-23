@@ -194,9 +194,9 @@ Using these APIs, the .NET developers can create, open, manipulate and save imag
 
 This project covers all the major features that helps you for Migration from Microsoft office Automation to Aspose.Below is the major outline of this project:
 
-1. [Aspose.Cells vs VSTO Excel](https://bitbucket.org/asposemarketplace/aspose-for-vsto/wiki/Aspose.Cells%20vs%20VSTO%20Excel)
-2. [Aspose.Words vs VSTO Words](https://bitbucket.org/asposemarketplace/aspose-for-vsto/wiki/Aspose.Words%20vs%20VSTO%20Words%20)
-3. [Aspose Slides vs VSTO PowerPoint](https://bitbucket.org/asposemarketplace/aspose-for-vsto/wiki/Aspose%20Slides%20vs%20VSTO%20PowerPoint.md)
-4. [Aspose Tasks vs VSTO MS Project](https://bitbucket.org/asposemarketplace/aspose-for-vsto/wiki/Aspose%20Tasks%20vs%20VSTO%20MS%20Project%20)
-5. [Aspose Email vs VSTO Outlook](https://bitbucket.org/asposemarketplace/aspose-for-vsto/wiki/Aspose%20Email%20vs%20VSTO%20Outlook)
-6. [Aspose Diagram vs VSTO Visio](https://bitbucket.org/asposemarketplace/aspose-for-vsto/wiki/Aspose%20Diagram%20vs%20VSTO%20Visio%20)
+1. [Aspose.Cells vs VSTO Excel](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Cells-vs-VSTO-Excel)
+2. [Aspose.Words vs VSTO Words](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Words-vs-VSTO-Words)
+3. [Aspose Slides vs VSTO PowerPoint](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Slides-vs-VSTO-PowerPoint)
+4. [Aspose Tasks vs VSTO MS Project](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Tasks-vs-VSTO-MS-Project)
+5. [Aspose Email vs VSTO Outlook](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Email-vs-VSTO-Outlook)
+6. [Aspose Diagram vs VSTO Visio](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Diagram-vs-VSTO-Visio)
