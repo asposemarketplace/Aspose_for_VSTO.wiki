@@ -4,5 +4,5 @@
 * [Update shape properties](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Update-shape-properties)
 * [Create a New Diagram](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Create-a-New-Diagram)
 
-** Download **
+**Download**
 * [Sample Code]()
