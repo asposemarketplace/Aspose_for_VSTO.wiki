@@ -1,5 +1,4 @@
-**VSTO**
-
+### **VSTO**
 The following steps are required to accomplish this task:
 
 1. Create a new project in Visual Studio.
@@ -63,8 +62,7 @@ The following steps are required to accomplish this task:
             Console.ReadLine();
 
 ```
-**Aspose.Tasks**
-
+###**Aspose.Tasks**
 The following steps are required to accomplish this task:
 
 1. Create a new project in Visual Studio.
@@ -124,5 +122,4 @@ The following steps are required to accomplish this task:
 ```
 
 **Download**
-
 * [Sample Code]()
