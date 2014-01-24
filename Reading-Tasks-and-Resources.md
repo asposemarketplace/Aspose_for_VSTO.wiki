@@ -122,4 +122,4 @@ The following steps are required to accomplish this task:
 ```
 
 **Download**
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/4/Reading.Tasks.and.Resources.Aspose.Tasks.zip)
