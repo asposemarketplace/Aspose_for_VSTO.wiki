@@ -195,8 +195,8 @@ Using these APIs, the .NET developers can create, open, manipulate and save imag
 This project covers all the major features that helps you for Migration from Microsoft office Automation to Aspose.Below is the major outline of this project:
 
 1. [Aspose.Cells vs VSTO Excel](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Cells-vs-VSTO-Excel)
-2. [Aspose.Words vs VSTO Words]()
-3. [Aspose Slides vs VSTO PowerPoint]()
-4. [Aspose Tasks vs VSTO MS Project]()
-5. [Aspose Email vs VSTO Outlook]()
-6. [Aspose Diagram vs VSTO Visio]()
+2. [Aspose.Words vs VSTO Words](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Words-vs-VSTO-Words)
+3. [Aspose Slides vs VSTO PowerPoint](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Slides-vs-VSTO-PowerPoint)
+4. [Aspose Tasks vs VSTO MS Project](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Tasks-vs-VSTO-MS-Project)
+5. [Aspose Email vs VSTO Outlook](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Email-vs-VSTO-Outlook)
+6. [Aspose Diagram vs VSTO Visio](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Diagram-vs-VSTO-Visio)
