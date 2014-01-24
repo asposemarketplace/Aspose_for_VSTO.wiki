@@ -52,4 +52,4 @@ The samples below use Aspose.Email to create the Outlook MSG file. It's written 
 ```
 
 **Download**
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/5/Creating.an.Outlook.Message.MSG.File.Aspose.Email.zip)
