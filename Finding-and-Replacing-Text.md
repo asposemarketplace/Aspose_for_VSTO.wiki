@@ -70,4 +70,4 @@ private static void findReplaceText(string strToFind, string strToReplaceWith)
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/3/Find.and.Replace.Text.without.Losing.Format.Aspose.Slides.zip)
