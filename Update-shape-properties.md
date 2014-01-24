@@ -106,4 +106,4 @@ When programming with Aspose.Diagram, you do not need Microsoft Visio on the mac
             }
 ```
 **Download**
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/6/Update.shape.properties.Aspose.Diagram.zip)
