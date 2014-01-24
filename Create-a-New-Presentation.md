@@ -50,4 +50,4 @@ private static void CreatePresentation()
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/3/Create.a.New.Presentation.Aspose.Slides.zip)
