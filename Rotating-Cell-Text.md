@@ -77,4 +77,4 @@ The code samples that follow show how to perform these steps first in VSTO, usin
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/1/Rotating.Cell.Text.Aspose.Cells.zip)
