@@ -389,4 +389,4 @@ Using Aspose.Slides for .NET, the following steps are performed:
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/3/Create.and.Embed.an.Excel.Chart.as.an.OLE.Object.Aspose.Slides.zip)
