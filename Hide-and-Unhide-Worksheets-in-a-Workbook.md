@@ -88,4 +88,4 @@ Below are code samples for VSTO and Aspose.Cells that illustrate how to unhide a
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/1/Hide.and.Unhide.Worksheets.in.a.Workbook.Aspose.Cells.zip)
