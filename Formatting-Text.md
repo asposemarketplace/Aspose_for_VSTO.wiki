@@ -92,4 +92,4 @@ Both the VSTO and Aspose.Slides methods take the following steps:
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/3/Format.Text.using.VSTO.and.Aspose.Slides.Aspose.Slides.zip)
