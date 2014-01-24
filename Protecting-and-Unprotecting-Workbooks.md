@@ -67,4 +67,4 @@ excelApp.Workbooks.Open(myPath, Missing.Value, Missing.Value,
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/1/Protecting.and.Unprotecting.Workbooks.Aspose.Cells.zip)
