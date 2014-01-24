@@ -9,4 +9,4 @@
 * [Creating an Outlook Contact](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Creating-an-Outlook-Contact)
 
 **Download**
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/5/Aspose.Email.Vs.VSTO.Outlook.zip)
