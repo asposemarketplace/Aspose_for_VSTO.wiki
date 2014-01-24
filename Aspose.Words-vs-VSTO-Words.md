@@ -5,4 +5,4 @@
 * [Fitting all Tables to the Page Width](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Fitting-all-Tables-to-the-Page-Width)
 
 **Download**
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/2/Aspose.Words.Vs.VSTO.Words.zip)
