@@ -7,4 +7,4 @@ This section includes the following topics:
 * [Create Resources and Link with tasks](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Create-Resources-and-Link-with-tasks)
 
 **Download**
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/4/Aspose.Tasks.Vs.VSTO.Project.zip)
