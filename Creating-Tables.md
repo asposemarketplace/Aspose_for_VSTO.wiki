@@ -84,4 +84,4 @@ The following steps add a table to a Microsoft PowerPoint slide using Aspose.Sli
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/3/Creating.a.Table.on.PowerPoint.Slide.Aspose.Slides.zip)
