@@ -58,4 +58,4 @@ string pstFilePath ="sample.pst";
 ```
 
 **Download**
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/5/Extract.Messages.from.PST.file.n.Save.in.MSG.Format.Aspose.Email.zip)
