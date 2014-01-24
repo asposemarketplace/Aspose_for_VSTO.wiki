@@ -69,4 +69,4 @@ To unmerge the cell(s), use the following lines of code for VSTO (C#) and Aspose
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/1/Merge.or.UnMerge.Cells.in.a.Worksheet.Aspose.Cells.zip)
