@@ -68,4 +68,4 @@ Using Aspose.Slides for .NET, perform the following steps:
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/3/Adding.Picture.Frame.with.Animation.Aspose.Slides.zip)
