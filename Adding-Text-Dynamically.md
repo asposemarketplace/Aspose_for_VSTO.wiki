@@ -83,4 +83,4 @@ Both methods follow these steps:
 ```
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/3/Adding.Text.Dynamically.Aspose.Slides.zip)
