@@ -1,7 +1,7 @@
 **This section includes the following topics:** 
 
-* [Reading an Outlook Message (MSG) File](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Reading-an-Outlook-Message-(MSG)-File)
-* [Creating an Outlook Message (MSG) File](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Creating-an-Outlook-Message-(MSG)-File)
+* [Reading an Outlook Message MSG File](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Reading-an-Outlook-Message-(MSG)-File)
+* [Creating an Outlook Message MSG File](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Creating-an-Outlook-Message-(MSG)-File)
 * [Adding Attachments and HTML Text to Outlook Msg File](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Adding-Attachments-and-HTML-Text-to-Outlook-MSG-File)
 * [Sending Meeting Request using Outlook Interop and Aspose.Email for .NET](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Sending-Meeting-Request-with-Outlook-Interop)
 * [Getting List of Messages from Inbox Folder of Microsoft Exchange Server Mailbox](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Getting-List-of-Messages-from-Inbox-Folder-of-Microsoft-Exchange-Server-Mailbox) 
