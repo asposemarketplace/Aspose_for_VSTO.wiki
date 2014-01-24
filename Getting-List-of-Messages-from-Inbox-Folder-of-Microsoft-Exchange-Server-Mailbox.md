@@ -47,4 +47,4 @@ However, Microsoft Outlook does not need to be installed on the machine where th
 ```
 
 **Download**
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/5/Getting.List.of.Messages.from.Inbox.of.Microsoft.Mailbox.Aspose.Email.zip)
