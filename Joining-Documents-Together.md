@@ -60,4 +60,4 @@ you can control how the documents appear joined together i.e continuous or on a 
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/2/Joining.Documents.Together.Aspose.Words.zip)
