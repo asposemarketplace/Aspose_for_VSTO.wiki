@@ -61,4 +61,4 @@ The code snippets below show how to perform the same task in C# using Aspose.Ema
 ```
 
 **Download**
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/5/Adding.Attachments.and.HTML.Text.to.Outlook.Msg.File.Aspose.Email.zip)
