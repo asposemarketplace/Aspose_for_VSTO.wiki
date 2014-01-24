@@ -56,4 +56,4 @@ This migration tip shows how to create a Microsot Outlook contact using Microsof
 ```
 
 **Download**
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/5/Creating.an.Outlook.Contact.Aspose.Email.zip)
