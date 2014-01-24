@@ -23,4 +23,4 @@
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/2/Fitting.all.Tables.to.the.Page.Width.Aspose.Words.zip)
