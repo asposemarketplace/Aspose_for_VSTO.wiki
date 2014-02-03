@@ -14,6 +14,10 @@
 * [Auto Filter Data](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Auto-Filter-Data)
 * [Wrapping Cell Text](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Wrapping-Cell-Text)
 * [Use Formulas Functions to Process Data](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Use-Formulas-Functions-to-Process-Data)
+* [Find Specific Word Occurrence](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Find-Specific-Word-Occurrence)
+* [Get Text of Specific Cell](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Get-Text-of-Specific-Cell)
+* [List All Worksheets in a Workbook](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/List-All-Worksheets-in-a-Workbook)
+* [Protect and unProtect Worksheets](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Protect-and-unProtect-Worksheets)
 
 **Download**
 
