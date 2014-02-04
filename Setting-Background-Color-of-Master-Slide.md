@@ -27,4 +27,4 @@
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/3/Setting.Background.color.of.Master.Slide.Aspose.Slides.zip)
