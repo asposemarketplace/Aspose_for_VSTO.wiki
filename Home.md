@@ -192,11 +192,26 @@ Using these APIs, the .NET developers can create, open, manipulate and save imag
 
 [![Learn More](http://www.aspose.com/Images/Learn-More.gif)](http://www.aspose.com/.net/imaging-component.aspx)[](http://www.aspose.com/demos/.net-components/aspose.imaging/default.aspx)
 
-This project covers all the major features that helps you for Migration from Microsoft office Automation to Aspose.Below is the major outline of this project:
+This project covers all the major features that helps you for Migration from Microsoft office Automation to Aspose and also if you wanted to know distinct features of Aspose.Below is the major outline of this project:
 
-1. [Aspose.Cells vs VSTO Excel](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Cells-vs-VSTO-Excel)
-2. [Aspose.Words vs VSTO Words](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Words-vs-VSTO-Words)
-3. [Aspose Slides vs VSTO PowerPoint](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Slides-vs-VSTO-PowerPoint)
-4. [Aspose Tasks vs VSTO MS Project](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Tasks-vs-VSTO-MS-Project)
-5. [Aspose Email vs VSTO Outlook](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Email-vs-VSTO-Outlook)
-6. [Aspose Diagram vs VSTO Visio](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Diagram-vs-VSTO-Visio)
+**1) Aspose.Cells vs VSTO Excel:**
+
+* [Missing features in VSTO in Comparison with Aspose.Cells](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Missing-features-in-VSTO-in-Comparison-with-Aspose.Cells)
+* [Code comparison for features common in Aspose.Cells and OpenXML Word](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Cells-vs-VSTO-Excel)
+
+**2) Aspose.Words vs VSTO Words:**
+
+* [Missing features in VSTO in Comparison with Aspose.Words](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Missing-features-in-VSTO-in-Comparison-with-Aspose.Words)
+* [Code comparison for features common in Aspose.Words and OpenXML Word](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Words-vs-VSTO-Words)
+
+**3) Aspose Slides vs VSTO PowerPoint:**
+
+* [Missing features in VSTO in Comparison with Aspose.Slides](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Missing-features-in-VSTO-in-Comparison-with-Aspose.Slides)
+* [Code comparison for features common in Aspose.Slides and OpenXML Word](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Slides-vs-VSTO-PowerPoint)
+
+**4) [Aspose Tasks vs VSTO MS Project](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Tasks-vs-VSTO-MS-Project)**
+
+**5) [Aspose Email vs VSTO Outlook](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Email-vs-VSTO-Outlook)**
+
+**6) [Aspose Diagram vs VSTO Visio](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Diagram-vs-VSTO-Visio)**
+
