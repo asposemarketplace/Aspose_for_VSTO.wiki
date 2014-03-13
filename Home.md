@@ -20,6 +20,8 @@ VSTO, or Visual Studio Tools for Office, or Microsoft Visual Studio Tools is par
 
 Before using the project we must know installation and requirements for both VSTO and Aspose. For more details simply go [here](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Requirement-and-Installation).
 
+Below are the Code Snippets of **Migration from Office Automation to Aspose** as well as **Aspose Only** features:
+
 **1) Aspose.Cells vs VSTO Excel:**
 
 * [Missing features in VSTO in Comparison with Aspose.Cells](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Missing-features-in-VSTO-in-Comparison-with-Aspose.Cells)
