@@ -5,7 +5,7 @@ The developers looking for file format libraries may need to walk through the fe
 * Features
 * Efforts required to use the library
 
-If you are a .NET developer looking for faster,easy and light-weight file format library to process files, you may need to compare VSTO(Visual Studio tool for Office) with Aspose. In this case, this project will help you to compare features and code in both libraries.
+If you are a .NET developer looking for faster,easy and light-weight file format library to process files, you may need to compare VSTO(Visual Studio tool for Office) with Aspose. In this case, this project will help you to compare features and code in both libraries. In addition, there are important [automation drawbacks](http://www.aspose.com/docs/display/wordsnet/Why+not+Automation) when using VSTO for server side file processing.
 
 ### VSTO: ###
 VSTO, or Visual Studio Tools for Office, or Microsoft Visual Studio Tools is part of Microsoft's Visual Studio .NET tools suite and supports the Microsoft .NET Framework. It is used by developers to write code connecting Microsoft Office Word, Excel and Outlook applications. Developers using VSTO can employ C# or Visual Basic languages. It is an alternative to Visual Basic for Applications, or VBA.
@@ -18,27 +18,32 @@ VSTO, or Visual Studio Tools for Office, or Microsoft Visual Studio Tools is par
 
 ### How to Use Aspose for VSTO? ###
 
-Before using the project we must know installation and requirements for both VSTO and Aspose. For more details simply go [here](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Requirement-and-Installation).
+Before using the project we must know installation and requirements for both VSTO and Aspose. For installation details, please visit [Requirements and Installation(https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Requirement-and-Installation).
 
 Below are the Code Snippets of **Migration from Office Automation to Aspose** as well as **Aspose Only** features:
 
 **1) Aspose.Cells vs VSTO Excel:**
 
 * [Missing features in VSTO in Comparison with Aspose.Cells](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Missing-features-in-VSTO-in-Comparison-with-Aspose.Cells)
-* [Code comparison for features common in Aspose.Cells and OpenXML Word](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Cells-vs-VSTO-Excel)
+* [Code comparison for features common in Aspose.Cells and VSTO Excel](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Cells-vs-VSTO-Excel)
 
 **2) Aspose.Words vs VSTO Words:**
 
 * [Missing features in VSTO in Comparison with Aspose.Words](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Missing-features-in-VSTO-in-Comparison-with-Aspose.Words)
-* [Code comparison for features common in Aspose.Words and OpenXML Word](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Words-vs-VSTO-Words)
+* [Code comparison for features common in Aspose.Words and VSTO Words](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Words-vs-VSTO-Words)
 
 **3) Aspose Slides vs VSTO PowerPoint:**
 
 * [Missing features in VSTO in Comparison with Aspose.Slides](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Missing-features-in-VSTO-in-Comparison-with-Aspose.Slides)
-* [Code comparison for features common in Aspose.Slides and OpenXML Word](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Slides-vs-VSTO-PowerPoint)
+* [Code comparison for features common in Aspose.Slides and VSTO PowerPoint](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Slides-vs-VSTO-PowerPoint)
 
-**4) [Aspose Tasks vs VSTO MS Project](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Tasks-vs-VSTO-MS-Project)**
+**4) Aspose Tasks vs VSTO MS Project**
 
-**5) [Aspose Email vs VSTO Outlook](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Email-vs-VSTO-Outlook)**
+[Code comparison for features common in Aspose Tasks and VSTO MS Project](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Tasks-vs-VSTO-MS-Project)
 
-**6) [Aspose Diagram vs VSTO Visio](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Diagram-vs-VSTO-Visio)**
+**5) Aspose Email vs VSTO Outlook**
+
+[Code comparison for features common in Aspose Email and VSTO Outlook](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Email-vs-VSTO-Outlook)
+
+**6) Aspose Diagram vs VSTO Visio**
+[Code comparison for features common in Aspose Diagram and VSTO Visio](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Diagram-vs-VSTO-Visio)
