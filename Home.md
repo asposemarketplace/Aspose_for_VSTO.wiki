@@ -46,4 +46,5 @@ Below are the Code Snippets of **Migration from Office Automation to Aspose** as
 [Code comparison for features common in Aspose Email and VSTO Outlook](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Email-vs-VSTO-Outlook)
 
 **6) Aspose Diagram vs VSTO Visio**
+
 [Code comparison for features common in Aspose Diagram and VSTO Visio](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Diagram-vs-VSTO-Visio)
