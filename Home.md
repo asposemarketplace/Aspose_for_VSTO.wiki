@@ -48,5 +48,4 @@ Below are the Code Snippets of **Migration from Office Automation to Aspose** as
 **6) Aspose Diagram vs VSTO Visio**
 
 * [Missing features in VSTO in Comparison with Aspose.Diagram](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Missing-features-in-VSTO-in-Comparison-with-Aspose.Diagram)
-
 * [Code comparison for features common in Aspose Diagram and VSTO Visio](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose-Diagram-vs-VSTO-Visio)
