@@ -43,4 +43,4 @@ Use the following code in your .NET application to do the same thing (lock any s
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/10/ProtectUnprotectShapes.Aspose.Diagram.zip)
