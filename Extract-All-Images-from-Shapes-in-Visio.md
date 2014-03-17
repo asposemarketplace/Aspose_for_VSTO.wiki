@@ -28,4 +28,4 @@ The following piece of code extracts all the images from a particular page.
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/10/ExtractAllImagesFromVisio.Aspose.Diagram.zip)
