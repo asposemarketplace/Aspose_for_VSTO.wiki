@@ -197,4 +197,4 @@ Protection applied using Aspose.Slides for .NET can only be removed with Aspose.
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/9/Presentation.Locking.Aspose.Slides.zip)
