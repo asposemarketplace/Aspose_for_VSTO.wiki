@@ -120,4 +120,4 @@ In **Aspose.Slides for .NET**, images can be added to slide shape and slide back
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/9/Rendering.Shapes.and.Slide.to.Images.Aspose.Slides.zip)
