@@ -18,7 +18,7 @@ VSTO, or Visual Studio Tools for Office, or Microsoft Visual Studio Tools is par
 
 ### How to Use Aspose for VSTO? ###
 
-Before using the project we must know installation and requirements for both VSTO and Aspose. For installation details, please visit [Requirements and Installation(https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Requirement-and-Installation).
+Before using the project we must know installation and requirements for both VSTO and Aspose. For installation details, please visit [Requirements and Installation](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Requirement-and-Installation).
 
 Below are the Code Snippets of **Migration from Office Automation to Aspose** as well as **Aspose Only** features:
 
