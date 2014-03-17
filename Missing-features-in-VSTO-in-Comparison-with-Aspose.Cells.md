@@ -8,4 +8,4 @@ Below is the list of major features unavailable in VSTO:
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_VSTO/releases/download/7/Aspose.Cells.features.Unavailable.in.VSTO.zip)
