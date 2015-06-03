@@ -11,7 +11,7 @@
 * [Rotating Cell Text](http://www.aspose.com/docs/display/cellsnet/1.2.9+Rotating+Cell+Text)
 * [Wrapping Cell Text](http://www.aspose.com/docs/display/cellsnet/1.2.10+Wrapping+Cell+Text)
 * [Get Text of Specific Cell](http://www.aspose.com/docs/display/cellsnet/1.2.11+Get+Text+of+Specific+Cell)
-* [List All Worksheets in a Workbook](http://www.aspose.com/docs/display/cellsnet/1.2.12+List+All+Worksheets+in+a+Workbook]
+* [List All Worksheets in a Workbook](http://www.aspose.com/docs/display/cellsnet/1.2.12+List+All+Worksheets+in+a+Workbook)
 * [Protect and unProtect Worksheets](http://www.aspose.com/docs/display/cellsnet/1.2.13+Protect+and+unProtect+Worksheets)
 * [Creating a Named Range](http://www.aspose.com/docs/display/cellsnet/1.2.14+Creating+a+Named+Range)
 * [Create a Pie Chart](http://www.aspose.com/docs/display/cellsnet/1.2.15+Create+a+Pie+Chart)
