@@ -1,7 +1,7 @@
 Below are the major features:
 
-* [Extract All Images from Shapes in Visio](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Extract-All-Images-from-Shapes-in-Visio)
-* [Protect Shapes in Visio](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Protect-Shapes-in-Visio)
+* [Extract All Images from Shapes in Visio](http://www.aspose.com/docs/display/diagramnet/1.3.1+Extract+All+Images+from+Shapes+in+Visio)
+* [Protect Shapes in Visio](http://www.aspose.com/docs/display/diagramnet/1.3.2+Protect+Shapes+in+Visio)
 
 **Download**
 
