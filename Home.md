@@ -27,10 +27,6 @@ Below are the Code Snippets of **Migration from Office Automation to Aspose** as
 * [Missing features in VSTO in Comparison with Aspose.Cells](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Missing-features-in-VSTO-in-Comparison-with-Aspose.Cells)
 * [Code comparison for features common in Aspose.Cells and VSTO Excel](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Aspose.Cells-vs-VSTO-Excel)
 
-#### What's New
-
-* [Aspose.Cells Vs VSTO Excel v1.1]()
-
 **2) Aspose.Words vs VSTO Words:**
 
 * [Missing features in VSTO in Comparison with Aspose.Words](https://github.com/asposemarketplace/Aspose_for_VSTO/wiki/Missing-features-in-VSTO-in-Comparison-with-Aspose.Words)
